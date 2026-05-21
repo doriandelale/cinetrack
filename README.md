@@ -1,16 +1,49 @@
-# React + Vite
+# CineTrack By Dorian Delale
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application web de suivi de films inspirée de Letterboxd, développée avec React et l'API TMDB.
 
-Currently, two official plugins are available:
+## Aperçu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+CineTrack permet de parcourir les films populaires, rechercher un titre, consulter la fiche complète d'un film et gérer une liste personnelle de films à voir et de films vus.
 
-## React Compiler
+## Fonctionnalités
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Page Découverte avec pagination et filtre par genre
+- Recherche en temps réel avec debounce
+- Fiche film complète avec casting et films similaires
+- Watchlist persistée en localStorage
+- Comparaison côte-à-côte de deux films
+- Design responsive avec Tailwind CSS
 
-## Expanding the ESLint configuration
+## Technologies utilisées
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 18
+- React Router v6
+- Tailwind CSS
+- API TMDB
+- Vite
+- localStorage
+
+## Installation
+
+git clone https://github.com/doriandelale/cinetrack.git
+cd cinetrack
+npm install
+
+Créez un fichier .env à la racine :
+
+VITE_TMDB_KEY=votre_clé_api
+VITE_TMDB_BASE=https://api.themoviedb.org/3
+VITE_IMG_BASE=https://image.tmdb.org/t/p
+
+Lancez le projet :
+
+npm run dev
+
+## Déploiement
+
+L'application est déployée sur Vercel : https://cinetrackapp.vercel.app
+
+## Crédits
+
+Données fournies par TMDB — Projet React Formation Développeur Full Stack.
