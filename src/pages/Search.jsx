@@ -25,6 +25,10 @@ function Search() {
     );
 
     return (
+
+
+
+
         <div className="px-6 py-8">
             <input
                 type="text"
@@ -34,16 +38,18 @@ function Search() {
                 className="w-full px-4 py-3 bg-gray-800 text-gray-200 rounded-xl border border-gray-700 focus:outline-none focus:border-cyan-400 transition placeholder-gray-500 mb-6"
             />
 
-            {!debouncedQuery.trim() && (
+             {!debouncedQuery.trim() && (
                 <EmptyState message="Tapez un titre pour rechercher un film" />
             )}
 
-            {loading && <Loader />}
+             {loading && <Loader />}
             {error && <p className="text-red-400 text-center py-10">Erreur : {error}</p>}
 
-            {data && (
+             {data && (
                 <>
-                    <p className="text-gray-400 text-sm mb-4">
+                     <p className= "text-gray-400 text-sm mb-4">
+
+
                         {data.results.length} film(s) pour "{debouncedQuery}"
                     </p>
                     {data.results.length === 0
@@ -52,6 +58,7 @@ function Search() {
                     }
                 </>
             )}
+
         </div>
     );
 }

@@ -2,6 +2,8 @@ import { Link, useNavigate } from 'react-router-dom';
 
 import { useState } from 'react';
 
+
+
 import { useWatchlist } from '../../context/WatchlistContext';
 
 function Navbar() {
@@ -24,7 +26,7 @@ function Navbar() {
 
     return (
 
-        <nav className="bg-gray-950 border-b border-gray-800 px-6 py-4 flex items-center justify-between gap-4">
+         <nav className="bg-gray-950 border-b border-gray-800 px-6 py-4 flex items-center justify-between gap-4">
 
             <Link to="/" className="text-cyan-400 font-bold text-xl tracking-tight flex-shrink-0">
                 CineTrack
@@ -49,13 +51,13 @@ function Navbar() {
 
                 <Link to="/" className="text-gray-400 hover:text-cyan-400 transition text-sm font-medium">
                     Decouverte
-                </Link>
+                 </Link>
                 <Link to="/ma-liste" className="text-gray-400 hover:text-cyan-400 transition text-sm font-medium flex items-center gap-1">
                     Ma Liste
                     {total > 0 && (
                         <span className="bg-cyan-500 text-black text-xs font-bold px-2 py-0.5 rounded-full">
               {total}
-            </span>
+             </span>
                     )}
                 </Link>
             </div>

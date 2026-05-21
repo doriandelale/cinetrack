@@ -23,8 +23,8 @@ function Watchlist() {
         <div className="px-6 py-8 max-w-5xl mx-auto">
             <h1 className="text-2xl font-bold text-gray-100 mb-6">Ma Liste</h1>
 
-            {/* Onglets */}
             <div className="flex gap-4 mb-8">
+
                 <button
                     onClick={() => setActiveTab('toWatch')}
                     className={`px-5 py-2 rounded-xl font-semibold text-sm transition ${
@@ -47,18 +47,21 @@ function Watchlist() {
                 </button>
             </div>
 
-            {/* Liste */}
+
+
             {currentList.length === 0
                 ? <EmptyState
                     message="Aucun film dans cette liste"
                     linkTo="/"
                     linkLabel="Decouvrir des films"
+
                 />
                 : <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
                     {currentList.map(movie => (
                         <div key={movie.id} className="relative">
                             <MovieCard movie={movie} />
                             <button
+
                                 onClick={() => handleMove(movie)}
                                 className="w-full mt-1 text-xs py-1 bg-gray-800 text-gray-400 hover:bg-gray-700 rounded-lg transition"
                             >
@@ -69,6 +72,7 @@ function Watchlist() {
                 </div>
             }
         </div>
+
     );
 }
 
