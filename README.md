@@ -8,6 +8,7 @@ CineTrack permet de parcourir les films populaires, rechercher un titre, consult
 
 ## Fonctionnalités
 
+
 - Page Découverte avec pagination et filtre par genre
 - Recherche en temps réel avec debounce
 - Fiche film complète avec casting et films similaires
@@ -16,7 +17,6 @@ CineTrack permet de parcourir les films populaires, rechercher un titre, consult
 - Design responsive avec Tailwind CSS
 
 ## Technologies utilisées
-
 - React 18
 - React Router v6
 - Tailwind CSS
@@ -27,6 +27,7 @@ CineTrack permet de parcourir les films populaires, rechercher un titre, consult
 ## Installation
 
 git clone https://github.com/doriandelale/cinetrack.git
+
 cd cinetrack
 npm install
 
@@ -43,7 +44,3 @@ npm run dev
 ## Déploiement
 
 L'application est déployée sur Vercel : https://cinetrackapp.vercel.app
-
-## Crédits
-
-Données fournies par TMDB — Projet React Formation Développeur Full Stack.
