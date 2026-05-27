@@ -1,5 +1,6 @@
 import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
+
 import Footer from './components/layout/Footer';
 import Discover from './pages/Discover';
 import Search from './pages/Search';
@@ -25,10 +26,12 @@ function App() {
                     <Route path="*" element={<NotFound />} />
 
 
-                </Routes>
+                 </Routes>
 
-            </main>
+             </main>
+
             <Footer />
+
         </div>
     );
 }

@@ -1,13 +1,15 @@
 import { useState } from 'react';
 import { useWatchlist } from '../context/WatchlistContext';
+
 import MovieCard from '../components/movies/MovieCard';
 import EmptyState from '../components/ui/EmptyState';
 
 function Watchlist() {
     const [activeTab, setActiveTab] = useState('toWatch');
-    const { toWatch, watched, addToWatch, addWatched } = useWatchlist();
 
-    const currentList = activeTab === 'toWatch' ? toWatch : watched;
+     const { toWatch, watched, addToWatch, addWatched } = useWatchlist();
+
+     const currentList = activeTab === 'toWatch' ? toWatch : watched;
 
     function handleMove(movie) {
         if (activeTab === 'toWatch') {
@@ -21,7 +23,8 @@ function Watchlist() {
 
     return (
         <div className="px-6 py-8 max-w-5xl mx-auto">
-            <h1 className="text-2xl font-bold text-gray-100 mb-6">Ma Liste</h1>
+
+             <h1 className="text-2xl font-bold text-gray-100 mb-6">Ma Liste</h1>
 
             <div className="flex gap-4 mb-8">
 
@@ -51,6 +54,7 @@ function Watchlist() {
 
             {currentList.length === 0
                 ? <EmptyState
+
                     message="Aucun film dans cette liste"
                     linkTo="/"
                     linkLabel="Decouvrir des films"
@@ -63,6 +67,7 @@ function Watchlist() {
                             <button
 
                                 onClick={() => handleMove(movie)}
+
                                 className="w-full mt-1 text-xs py-1 bg-gray-800 text-gray-400 hover:bg-gray-700 rounded-lg transition"
                             >
                                 {activeTab === 'toWatch' ? 'Deplacer vers Vus' : 'Deplacer vers A voir'}

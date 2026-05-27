@@ -61,6 +61,7 @@ function MovieCard({ movie }) {
                 <button
                     onClick={() => addWatched(movie)}
 
+
                     className={`flex-1 text-xs py-1 rounded-lg font-semibold transition ${
                         
                         isWatched(movie.id)
